@@ -1,0 +1,5 @@
+Name: k Venkata durga
+course:Bca
+roll num:22
+Suc:2358250064
+college: Aditya degree college
